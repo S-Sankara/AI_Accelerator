@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1772137159" />
+    <testcase name="test_full_system" classname="tests.test_top" file="/Users/sankara/AI_Accelerator/tests/test_top.py" lineno="5" time="0.005037069320678711" sim_time_ns="140.0" ratio_time="27793.93950868557" />
+  </testsuite>
+</testsuites>
