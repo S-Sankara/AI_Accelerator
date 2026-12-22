@@ -39,7 +39,8 @@ module controller #(
         case (current_state)
             IDLE:    if (start) next_state = LOAD;
             LOAD:    if (counter == ARRAY_SIZE - 1) next_state = COMPUTE;
-            COMPUTE: if (counter == (ARRAY_SIZE * 2)) next_state = FINISH;
+            // The last column needs 2N-1 enabled cycles: N-1 for x to cross the row, N for the sum to come down
+            COMPUTE: if (counter == (ARRAY_SIZE * 3 - 2)) next_state = FINISH;
             FINISH:  next_state = IDLE;
         endcase
     end
@@ -51,6 +52,8 @@ module controller #(
             en <= 0;
             load_weight <= 0;
             done <= 0;
+            weight_addr <= 0;
+            input_addr <= 0;
         end else begin
             case (current_state)
                 IDLE: begin
