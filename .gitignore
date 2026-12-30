@@ -1,2 +1,6 @@
 pdk/
 runs/
+
+# UVM testbench
+uvm/build*/
+uvm/uvm-verilator/
