@@ -25,7 +25,7 @@ async def test_full_system(dut):
     dut.input_buffer.ram[0].value = 5 # 0x00000005
     
     # 4. Initialize other RAM slots to 0
-    for i in range(1, 256):
+    for i in range(1, 16):
         dut.weight_buffer.ram[i].value = 0
         dut.input_buffer.ram[i].value = 0
 

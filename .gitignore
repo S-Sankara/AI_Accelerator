@@ -4,3 +4,10 @@ runs/
 # UVM testbench
 uvm/build*/
 uvm/uvm-verilator/
+
+# Local files
+.venv/
+sim_build/
+results.xml
+__pycache__/
+.DS_Store
